@@ -1,8 +1,9 @@
 # A multimodal digital phenotyping dataset for depression and anxiety assessment under free-living conditions
 
-[![Version](https://img.shields.io/badge/version-1.0.3-2ea44f?style=for-the-badge)](https://github.com/neurai-vn/Neurai-VN-SciData)
+[![Version](https://img.shields.io/badge/version-1.0.4-2ea44f?style=for-the-badge)](https://github.com/neurai-vn/Neurai-VN-SciData)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC--BY%204.0-purple?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
-[![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.18976768-1682D4?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.18976768)
+[![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24961549-1682D4?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24961549)
+
 
 <!-- --- -->
 
@@ -129,6 +130,7 @@ Figure. Representative passive sensing data from participant P0065 collected bet
 
 | Version | Release Date | Changes |
 |---|---|---|
+| **1.0.4** | December 7, 2026 | Updated previously unknown entries in the ```history_psy``` and ```drug_use``` fields of the ```study_info.csv``` file |
 | **1.0.3** | September 3, 2026 | Correction of some invalid smartphone data in **P0002, P0005, P0006** |
 | **1.0.2** | August 16, 2026 | Removed invalid smartphone data in **P0002, P0006, P0070, P0078, and P0081**. |
 | **1.0.1** | August 14, 2026 | Updated metadata. Corrected files and file names to ensure consistency with the manuscript. |
@@ -149,7 +151,7 @@ Figure. Representative passive sensing data from participant P0065 collected bet
 If you use this dataset in your research, please cite the dataset on Zenodo.
 
 ```bibtex
-@dataset{cuong_q_pham_2026_22311204,
+@dataset{cuong_q_pham_2026_24961549,
   author       = {Cuong Q. Pham and
                   Duong T. H. Vu and
                   Long K. H. Nguyen and
@@ -164,11 +166,11 @@ If you use this dataset in your research, please cite the dataset on Zenodo.
                    depression and anxiety assessment under free-
                    living conditions
                   },
-  month        = sep,
+  month        = nov,
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {1.0.3},
-  doi          = {10.5281/zenodo.22311204},
-  url          = {https://doi.org/10.5281/zenodo.22311204},
+  version      = {1.0.4},
+  doi          = {10.5281/zenodo.24961549},
+  url          = {https://doi.org/10.5281/zenodo.24961549},
 }
 ```
